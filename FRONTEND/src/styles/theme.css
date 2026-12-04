@@ -1,0 +1,220 @@
+:root {
+  /* ==========================================================================
+     HireSphere Centralised Design Tokens (Phase 1 Foundation)
+     ========================================================================== */
+
+  /* Core Brand & Editorial Surfaces */
+  --hs-bg: #faf6ee;
+  --hs-bg-alt: #f2ece1;
+  --hs-surface: #ffffff;
+  --hs-surface-soft: #fcfaf6;
+
+  /* Brand Ink & Navy */
+  --hs-ink: #132033;
+  --hs-ink-secondary: #3f4b5b;
+  --hs-blueberry-dark: #3a4859;
+  --hs-blueberry: #6b7a8f;
+
+  /* Apricot Avalanche Accents */
+  --hs-apricot: #f7882f;
+  --hs-apricot-hover: #e1721b;
+  --hs-apricot-soft: rgba(247, 136, 47, 0.14);
+  --hs-citrus: #f7c331;
+  --hs-citrus-soft: rgba(247, 195, 49, 0.2);
+  --hs-apple-core: #dcc7aa;
+  --hs-apple-core-soft: rgba(220, 199, 170, 0.34);
+
+  /* Borders & Semantic Feedback */
+  --hs-border: #e6dfd3;
+  --hs-border-strong: #d5ccbe;
+  --hs-success: #1f8a58;
+  --hs-success-soft: rgba(31, 138, 88, 0.12);
+  --hs-danger: #c93b3b;
+  --hs-danger-soft: rgba(201, 59, 59, 0.12);
+  --hs-info: #2d6cdf;
+  --hs-info-soft: rgba(45, 108, 223, 0.11);
+
+  /* Spacing Scale */
+  --hs-space-1: 4px;
+  --hs-space-2: 8px;
+  --hs-space-3: 12px;
+  --hs-space-4: 16px;
+  --hs-space-5: 24px;
+  --hs-space-6: 32px;
+  --hs-space-7: 48px;
+  --hs-space-8: 64px;
+
+  /* Elevation & Radius */
+  --hs-shadow-xs: 0 2px 8px rgba(19, 32, 51, 0.03);
+  --hs-shadow-sm: 0 8px 24px rgba(19, 32, 51, 0.05);
+  --hs-shadow-md: 0 18px 42px rgba(19, 32, 51, 0.08);
+  --hs-radius-sm: 8px;
+  --hs-radius-md: 12px;
+  --hs-radius-lg: 16px;
+  --hs-radius-xl: 20px;
+  --hs-radius-pill: 999px;
+
+  /* Typography */
+  --hs-font-display: 'Neue Haas Grotesk Display Pro', 'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --hs-font-body: 'Neue Haas Grotesk Display Pro', 'DM Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--hs-bg);
+  color: var(--hs-ink);
+  font-family: var(--hs-font-body);
+  font-size: 15px;
+  line-height: 22px;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--hs-font-display);
+  color: var(--hs-ink);
+  letter-spacing: -0.025em;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 52px;
+  line-height: 59px;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: 36px;
+  line-height: 43px;
+  font-weight: 800;
+}
+
+h3 {
+  font-size: 26px;
+  line-height: 33px;
+  font-weight: 700;
+}
+
+h4 {
+  font-size: 20px;
+  line-height: 27px;
+  font-weight: 700;
+}
+
+h5 {
+  font-size: 16px;
+  line-height: 23px;
+  font-weight: 700;
+}
+
+p {
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--hs-ink-secondary);
+}
+
+a {
+  color: var(--hs-apricot);
+  text-decoration: none;
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+a:hover {
+  color: var(--hs-apricot-hover);
+}
+
+.hs-text-accent {
+  color: var(--hs-apricot);
+}
+
+.hs-text-muted {
+  color: var(--hs-blueberry);
+}
+
+.min-w-0 {
+  min-width: 0;
+}
+
+.hs-kicker {
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: var(--hs-radius-pill);
+  background-color: var(--hs-apple-core-soft);
+  color: #825325;
+  font-size: 11px;
+  line-height: 17px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.hs-page-title {
+  font-size: 28px;
+  line-height: 35px;
+  font-weight: 800;
+  color: var(--hs-ink);
+  margin-bottom: 6px;
+}
+
+.hs-page-subtitle {
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--hs-blueberry);
+  margin-bottom: 0;
+}
+
+/* Scroll Reveal Microinteraction */
+.hs-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hs-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hs-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  h1 {
+    font-size: 40px;
+    line-height: 47px;
+  }
+
+  h2 {
+    font-size: 28px;
+    line-height: 35px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  h1 {
+    font-size: 33px;
+    line-height: 40px;
+  }
+
+  .hs-page-title {
+    font-size: 24px;
+    line-height: 31px;
+  }
+}

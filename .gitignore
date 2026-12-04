@@ -1,0 +1,12 @@
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+BACKEND/uploads/resumes/*
+!BACKEND/uploads/resumes/.gitkeep
+BACKEND/uploads/logos/*
+!BACKEND/uploads/logos/.gitkeep
+BACKEND/uploads/avatars/*
+!BACKEND/uploads/avatars/.gitkeep
+.mongodb-data/
